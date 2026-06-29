@@ -1,4 +1,4 @@
-# 
+# Personalizado AI Stock Price Predictor scripts. Con visión por computadora y entrenamiento de modelos — optimizado para el máximo rendimiento.
 
 
 
